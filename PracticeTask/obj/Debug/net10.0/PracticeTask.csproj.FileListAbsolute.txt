@@ -1,0 +1,14 @@
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/bin/Debug/net10.0/PracticeTask
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/bin/Debug/net10.0/PracticeTask.deps.json
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/bin/Debug/net10.0/PracticeTask.runtimeconfig.json
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/bin/Debug/net10.0/PracticeTask.dll
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/bin/Debug/net10.0/PracticeTask.pdb
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.AssemblyInfoInputs.cache
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.AssemblyInfo.cs
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.csproj.CoreCompileInputs.cache
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.dll
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/refint/PracticeTask.dll
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.pdb
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/PracticeTask.genruntimeconfig.cache
+/Users/burble/Desktop/Ahmad/C#/week4/lesson4/PracticeTask/obj/Debug/net10.0/ref/PracticeTask.dll
